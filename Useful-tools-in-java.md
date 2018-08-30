@@ -45,3 +45,12 @@ Useful tool in java
     .forEachOrdered(e -> finalMap.put(e.getKey(),e.getValue()));
     
     System.out.println(finalMap); //out: {2=5, 1=3, 4=2, 3=0}
+### 3. Get first element in a map
+    Map<Integer,Long> map = new HashMap<Integer,Long>();
+    map.put(3,0L);
+    map.put(2,5L);
+    map.put(1,3L);
+    map.put(4,2L);
+    
+    System.out.println("Key:"+map.entrySet().stream().findFirst().get().getKey()); //out: Key:1
+    System.out.print("Value:"+map.entrySet().stream().findFirst().get().getValue());//out: Value:3
