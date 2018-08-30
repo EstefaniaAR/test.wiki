@@ -51,7 +51,7 @@
        return finalMap.entrySet().stream().findFirst().get().getKey();
      }
     }
-### 2. Get elements in common between two lists - java 8
+### 2. Get the elements in common between two lists - java 8
      class Solution 
      {
        public static void main(String[] args) 
