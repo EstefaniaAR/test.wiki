@@ -23,3 +23,25 @@ Useful tool in java
                                )
       ;
     System.out.println(group); // out: {1=3, 2=1, 3=2}
+
+### 2. Sort a map by values
+    Map<Integer,Long> list = new HashMap<Integer,Long>();
+    list.put(3,0L);
+    list.put(2,5L);
+    list.put(1,3L);
+    list.put(4,2L);
+     Map<Integer, Long> finalMap = new LinkedHashMap<>();
+    //This method does not mutate the original map
+    list
+    .entrySet()
+    .stream()
+    .sorted
+    (
+      Map
+      .Entry
+      .<Integer,Long>comparingByValue()
+      .reversed()
+    )
+    .forEachOrdered(e -> finalMap.put(e.getKey(),e.getValue()));
+    
+    System.out.println(finalMap); //out: {2=5, 1=3, 4=2, 3=0}
