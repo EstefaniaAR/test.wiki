@@ -24,7 +24,7 @@ Useful tool in java
       ;
     System.out.println(group); // out: {1=3, 2=1, 3=2}
 
-### 2. Sort a map by values
+### 2. Sorting a map by values
     Map<Integer,Long> list = new HashMap<Integer,Long>();
     list.put(3,0L);
     list.put(2,5L);
