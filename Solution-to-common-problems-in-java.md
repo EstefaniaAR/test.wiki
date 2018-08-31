@@ -94,3 +94,59 @@
          return result;
        }
      }
+### 3. Find two numbers within an array that their sum be K 
+     import java.io.*;
+     import java.util.*;
+     import java.util.Map;
+     import java.util.stream.Collectors;
+
+     class Solution 
+     {
+       public static void main(String[] args) 
+       {
+         ArrayList<Integer> array = new ArrayList<Integer>();
+         array.add(10);
+         array.add(15);
+         array.add(3);
+         array.add(7);
+         int k=17;
+         List<Integer> result=getNumbers(k,array);
+         if(result.size()==2)
+           System.out.println(result.get(0)+" + "+result.get(1)+" = "+ k);
+         else
+           System.out.println("No numbers found");
+    
+       }
+  
+       public static List<Integer> getNumbers(int k, List<Integer>array)
+       {
+         Map<Integer,Integer> map = array
+                                   .stream()
+                                   .sorted()
+                                   .collect(Collectors
+                                             .toMap(Integer::intValue,Integer::intValue));
+         List <Integer> result= new ArrayList<Integer>();
+         for (Map.Entry<Integer, Integer> entry : map.entrySet())
+         {
+           int reo = k - entry.getKey();
+           if((reo == entry.getKey() && reo + entry.getKey()> k) )
+           {
+             break;
+           }
+           else if(reo < (1+entry.getKey()))
+           {
+             break;
+           }
+           else
+           {
+             if(map.containsKey(reo))
+             {
+               result.add(reo);
+               result.add(entry.getKey());
+               break;
+             }
+           }
+         }
+         return result;
+       }
+     }
