@@ -1,4 +1,4 @@
-### 1. Get the most frequent element in a list
+### 1. Get the most frequent element in a list - java 8
     class Solution 
     {
       public static void main(String[] args) 
@@ -94,7 +94,7 @@
          return result;
        }
      }
-### 3. Find two numbers within an array that their sum be K 
+### 3. Find two numbers within an array that their sum be K - java 8
      import java.io.*;
      import java.util.*;
      import java.util.Map;
