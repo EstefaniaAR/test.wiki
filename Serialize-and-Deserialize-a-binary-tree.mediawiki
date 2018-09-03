@@ -1,9 +1,7 @@
-     import java.io.*;
-     import java.util.*;
-
+     
      class Solution 
      {
-         public static void main(String[] args) 
+       public static void main(String[] args) 
          {
          // Init a tree level 1
          Node root = new Node("root",null,null);
